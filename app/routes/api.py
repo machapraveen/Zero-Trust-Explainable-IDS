@@ -47,7 +47,7 @@ def api_index():
     # Check if client wants JSON
     if request.headers.get('Accept') == 'application/json':
         return jsonify({
-            'name': 'ZT-XAIIDS API',
+            'name': 'Zero-Trust IDS API',
             'version': 'v1',
             'status': 'operational',
             'endpoints': {

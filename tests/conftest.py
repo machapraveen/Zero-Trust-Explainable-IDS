@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Test Configuration
+Zero-Trust IDS Test Configuration
 ==========================
 Pytest fixtures and configuration
 """

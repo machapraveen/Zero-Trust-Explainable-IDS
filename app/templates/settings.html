@@ -9,7 +9,7 @@
             <i class="bi bi-gear-fill text-primary"></i>
             System Settings
         </h1>
-        <p class="page-subtitle">Configure ZT-XAIIDS system parameters and preferences</p>
+        <p class="page-subtitle">Configure Zero-Trust IDS system parameters and preferences</p>
     </div>
     <div class="header-actions">
         <button class="btn btn-outline-secondary me-2" onclick="resetSettings()">
@@ -61,12 +61,12 @@
                         <span class="info-value">1.0.0</span>
                     </div>
                     <div class="info-item">
-                        <span class="info-label">Last Updated</span>
-                        <span class="info-value">Dec 9, 2025</span>
+                        <span class="info-label">Department</span>
+                        <span class="info-value">CSE - AIML</span>
                     </div>
                     <div class="info-item">
-                        <span class="info-label">License</span>
-                        <span class="info-value badge-pro">Enterprise</span>
+                        <span class="info-label">Institution</span>
+                        <span class="info-value badge-pro">ACET</span>
                     </div>
                 </div>
             </div>
@@ -87,10 +87,10 @@
                                 <div class="setting-row">
                                     <div class="setting-info">
                                         <label class="setting-label">System Name</label>
-                                        <small class="setting-desc">Display name for the ZT-XAIIDS system</small>
+                                        <small class="setting-desc">Display name for the Zero-Trust IDS framework</small>
                                     </div>
                                     <div class="setting-control">
-                                        <input type="text" class="form-control" value="ZT-XAIIDS Production" id="systemName">
+                                        <input type="text" class="form-control" value="Explainable Zero-Trust IDS" id="systemName">
                                     </div>
                                 </div>
                                 
@@ -414,7 +414,7 @@
                                             </div>
                                             <div class="col-12">
                                                 <label class="form-label">Recipients</label>
-                                                <textarea class="form-control" rows="2" placeholder="One email per line">admin@ztxai.local
+                                                <textarea class="form-control" rows="2" placeholder="One email per line">admin@zerotrust.local
 soc-team@company.com</textarea>
                                             </div>
                                         </div>
@@ -498,7 +498,7 @@ soc-team@company.com</textarea>
                                 <div class="api-key-section">
                                     <label class="setting-label">API Key</label>
                                     <div class="api-key-display">
-                                        <code id="apiKey">sk-ztxai-prod-a1b2c3d4e5f6g7h8i9j0</code>
+                                        <code id="apiKey">sk-zero-trust-prod-a1b2c3d4e5f6g7h8i9j0</code>
                                         <button class="btn btn-sm btn-outline-primary" onclick="copyApiKey()">
                                             <i class="bi bi-clipboard"></i>
                                         </button>
@@ -1404,7 +1404,7 @@ function copyApiKey() {
 // Regenerate API key
 function regenerateApiKey() {
     if (confirm('Are you sure? This will invalidate your current API key.')) {
-        document.getElementById('apiKey').textContent = 'sk-ztxai-prod-' + Math.random().toString(36).substring(2, 22);
+        document.getElementById('apiKey').textContent = 'sk-zero-trust-prod-' + Math.random().toString(36).substring(2, 22);
     }
 }
 

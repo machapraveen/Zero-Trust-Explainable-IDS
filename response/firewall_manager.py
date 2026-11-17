@@ -1,5 +1,5 @@
 """
-Firewall Manager for ZT-XAIIDS
+Firewall Manager for Zero-Trust IDS
 
 This module provides cross-platform firewall management:
 - Windows: netsh advfirewall
@@ -128,7 +128,7 @@ class FirewallBackend(ABC):
 class WindowsFirewall(FirewallBackend):
     """Windows Firewall backend using netsh."""
     
-    RULE_PREFIX = "ZTXAIIDS_"
+    RULE_PREFIX = "ZEROTRUST_IDS_"
     
     async def is_available(self) -> bool:
         """Check if Windows Firewall is available."""
@@ -215,7 +215,7 @@ class WindowsFirewall(FirewallBackend):
             return False
     
     async def list_rules(self) -> List[FirewallRule]:
-        """List all ZT-XAIIDS managed rules."""
+        """List all Zero-Trust IDS managed rules."""
         # netsh output parsing is complex; return empty for now
         # In production, you'd parse: netsh advfirewall firewall show rule name=all
         return []
@@ -224,7 +224,7 @@ class WindowsFirewall(FirewallBackend):
 class LinuxFirewall(FirewallBackend):
     """Linux Firewall backend using iptables."""
     
-    CHAIN_NAME = "ZTXAIIDS"
+    CHAIN_NAME = "ZEROTRUST_IDS"
     
     async def is_available(self) -> bool:
         """Check if iptables is available."""
@@ -291,7 +291,7 @@ class LinuxFirewall(FirewallBackend):
         cmd.extend(['-j', action])
         
         # Add comment with rule ID
-        cmd.extend(['-m', 'comment', '--comment', f'ZTXAIIDS_{rule.rule_id}'])
+        cmd.extend(['-m', 'comment', '--comment', f'ZEROTRUST_IDS_{rule.rule_id}'])
         
         try:
             logger.info(f"Executing: {' '.join(cmd)}")
@@ -317,7 +317,7 @@ class LinuxFirewall(FirewallBackend):
         # Find and remove rule with matching comment
         cmd = [
             'iptables', '-D', self.CHAIN_NAME,
-            '-m', 'comment', '--comment', f'ZTXAIIDS_{rule_id}'
+            '-m', 'comment', '--comment', f'ZEROTRUST_IDS_{rule_id}'
         ]
         
         try:
@@ -333,7 +333,7 @@ class LinuxFirewall(FirewallBackend):
             return False
     
     async def list_rules(self) -> List[FirewallRule]:
-        """List ZT-XAIIDS managed rules."""
+        """List Zero-Trust IDS managed rules."""
         return []
 
 
@@ -390,7 +390,7 @@ class AzureNSGFirewall(FirewallBackend):
             
             # Create new rule
             nsg_rule = SecurityRule(
-                name=f"ZTXAIIDS_{rule.rule_id}",
+                name=f"ZEROTRUST_IDS_{rule.rule_id}",
                 protocol=rule.protocol.value if rule.protocol != Protocol.ANY else '*',
                 source_address_prefix=rule.source_ip or '*',
                 destination_address_prefix=rule.destination_ip or '*',
@@ -399,7 +399,7 @@ class AzureNSGFirewall(FirewallBackend):
                 access='Deny' if rule.action == FirewallAction.BLOCK else 'Allow',
                 priority=rule.priority,
                 direction='Inbound' if rule.direction == RuleDirection.INBOUND else 'Outbound',
-                description=rule.reason or f"ZT-XAIIDS auto-generated rule"
+                description=rule.reason or f"Zero-Trust IDS auto-generated rule"
             )
             
             # Add to NSG
@@ -430,7 +430,7 @@ class AzureNSGFirewall(FirewallBackend):
                 self.nsg_name
             )
             
-            rule_name = f"ZTXAIIDS_{rule_id}"
+            rule_name = f"ZEROTRUST_IDS_{rule_id}"
             nsg.security_rules = [
                 r for r in nsg.security_rules
                 if r.name != rule_name
@@ -450,7 +450,7 @@ class AzureNSGFirewall(FirewallBackend):
             return False
     
     async def list_rules(self) -> List[FirewallRule]:
-        """List ZT-XAIIDS managed NSG rules."""
+        """List Zero-Trust IDS managed NSG rules."""
         return []
 
 

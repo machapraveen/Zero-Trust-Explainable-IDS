@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-ZT-XAIIDS Application Entry Point
+Zero-Trust IDS Application Entry Point
 ==================================
 Explainable Deep Learning Framework for Zero-Trust Intrusion Detection
 Using Multi-Level Network Traffic Analytics
@@ -19,7 +19,7 @@ from app import create_app
 
 def parse_arguments():
     parser = argparse.ArgumentParser(
-        description='ZT-XAIIDS - Explainable Deep Learning Framework for Zero-Trust Intrusion Detection'
+        description='Zero-Trust IDS - Explainable Deep Learning Framework for Zero-Trust Intrusion Detection'
     )
     parser.add_argument('--host', type=str, default='127.0.0.1', help='Host to bind to')
     parser.add_argument('--port', type=int, default=5000, help='Port to bind to')
@@ -37,7 +37,7 @@ def main():
 
     app = create_app()
     print("=" * 72)
-    print("  ZT-XAIIDS | Explainable Deep Learning Zero-Trust Intrusion Detection")
+    print("  Zero-Trust IDS | Explainable Deep Learning Zero-Trust Intrusion Detection")
     print("  Aditya College of Engineering and Technology (Dept. of CSE - AIML)")
     print("=" * 72)
     print(f"  URL:            http://{args.host}:{args.port}")

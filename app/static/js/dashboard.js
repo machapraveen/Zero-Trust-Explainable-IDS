@@ -1,5 +1,5 @@
 /*
- * ZT-XAIIDS Dashboard JavaScript
+ * Zero-Trust IDS Dashboard JavaScript
  * Real-time updates and interactive features
  */
 

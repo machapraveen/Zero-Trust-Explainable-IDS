@@ -1,5 +1,5 @@
 """
-Live Network Capture Module for ZT-XAIIDS
+Live Network Capture Module for Zero-Trust IDS
 Real-time packet capture and analysis using Scapy.
 Requires: Npcap (Windows) or libpcap (Linux/Mac)
 """
@@ -179,7 +179,7 @@ class StatisticsCallback(PacketCallback):
 class DetectionCallback(PacketCallback):
     """
     Callback that performs real-time anomaly detection.
-    Integrates with the ZT-XAIIDS detection engine.
+    Integrates with the Zero-Trust IDS detection engine.
     """
     
     def __init__(self, detector=None, alert_callback: Optional[Callable] = None):
@@ -602,7 +602,7 @@ class LiveCapture:
 class LiveCaptureManager:
     """
     High-level manager for live capture with integrated detection.
-    Suitable for integration with the ZT-XAIIDS Flask application.
+    Suitable for integration with the Zero-Trust IDS Flask application.
     """
     
     def __init__(self, detector=None):
@@ -699,7 +699,7 @@ def quick_capture(
 if __name__ == '__main__':
     # Example usage
     print("=" * 60)
-    print("ZT-XAIIDS Live Capture Module")
+    print("Zero-Trust IDS Live Capture Module")
     print("=" * 60)
     
     # List interfaces

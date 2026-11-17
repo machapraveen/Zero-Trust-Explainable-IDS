@@ -17,7 +17,7 @@ def zt_client():
     with app.app_context():
         db.create_all()
         if not User.query.filter_by(username="admin").first():
-            u = User(username="admin", email="admin@ztxai.local", role="admin")
+            u = User(username="admin", email="admin@zerotrust.local", role="admin")
             u.set_password("admin123")
             db.session.add(u)
             db.session.commit()

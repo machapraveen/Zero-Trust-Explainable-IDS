@@ -26,7 +26,7 @@
 
 Modern enterprise and edge networks face sophisticated, multi-stage cyber threats where traditional perimeter-based intrusion detection systems suffer from high false-positive rates and opaque ("black-box") deep learning predictions.
 
-**ZT-XAIIDS** implements an end-to-end **Explainable Deep Learning Framework for Zero-Trust Intrusion Detection Using Multi-Level Network Traffic Analytics** under the core Zero-Trust mandate (*"Never Trust, Always Verify"*):
+**Zero-Trust IDS** implements an end-to-end **Explainable Deep Learning Framework for Zero-Trust Intrusion Detection Using Multi-Level Network Traffic Analytics** under the core Zero-Trust mandate (*"Never Trust, Always Verify"*):
 
 1. **Stage 1 — Multi-Level Network Traffic Input:** Extracts 24 behavioral features spanning **L1 Packet-Level** (TCP flags, packet size distribution, payload entropy), **L2 Flow-Level** (duration, throughput, inter-arrival timing), and **L3 Session / Zero-Trust / Edge-IoT** (failed authentication rate, east-west lateral movement, device posture, and Edge/IoT drift).
 2. **Stage 2 — Leak-Free Preprocessing & Feature Extraction:** Performs strict train-split median imputation and `StandardScaler` normalization without data leakage.
@@ -61,7 +61,7 @@ Zero-Trust Decision Engine (Entity Trust Score + Automated Policy Enforcement)
 ### Option 1: Docker Deployment (Recommended)
 ```powershell
 docker compose up --build -d
-docker exec ztxai-app python -m utils.seed_data --clear --flows 1500 --alerts 150
+docker exec zero-trust-app python -m utils.seed_data --clear --flows 1500 --alerts 150
 ```
 - **SOC Dashboard & Zero-Trust Lab:** http://localhost (or http://localhost:5000)
 - **Zero-Trust Live XAI Lab:** http://localhost/zero-trust

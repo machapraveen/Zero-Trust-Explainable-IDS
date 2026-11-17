@@ -1,4 +1,4 @@
-# ZT-XAIIDS Dependencies
+# Zero-Trust IDS Dependencies
 # =====================
 # Explainable Deep Learning Framework for Zero-Trust Intrusion Detection
 # Using Multi-Level Network Traffic Analytics

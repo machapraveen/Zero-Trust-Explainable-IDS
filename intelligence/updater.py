@@ -1,5 +1,5 @@
 """
-Feed Updater for ZT-XAIIDS
+Feed Updater for Zero-Trust IDS
 
 This module provides:
 - Scheduled feed updates

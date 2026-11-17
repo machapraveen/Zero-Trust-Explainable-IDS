@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Configuration Module
+Zero-Trust IDS Configuration Module
 ============================
 Central configuration for the entire application.
 Supports multiple environments: development, testing, production.
@@ -17,17 +17,17 @@ class Config:
     """Base configuration class."""
     
     # Application
-    APP_NAME = "ZT-XAIIDS"
+    APP_NAME = "Zero-Trust IDS"
     APP_VERSION = "1.0.0"
     APP_DESCRIPTION = "Explainable Deep Learning Framework for Zero-Trust Intrusion Detection"
     
     # Flask
-    SECRET_KEY = os.environ.get('SECRET_KEY') or 'ztxai-ids-super-secret-key-change-in-production'
+    SECRET_KEY = os.environ.get('SECRET_KEY') or 'zero-trust-ids-super-secret-key-change-in-production'
     TEMPLATES_AUTO_RELOAD = True
     SEND_FILE_MAX_AGE_DEFAULT = 0
     
     # Database
-    SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or f'sqlite:///{BASE_DIR / "data" / "ztxai_ids.db"}'
+    SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or f'sqlite:///{BASE_DIR / "data" / "zero_trust_ids.db"}'
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     SQLALCHEMY_ECHO = False
     
@@ -42,7 +42,7 @@ class Config:
     # Logging
     LOG_LEVEL = os.environ.get('LOG_LEVEL') or 'INFO'
     LOG_FORMAT = '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
-    LOG_FILE = BASE_DIR / 'data' / 'logs' / 'ztxai_ids.log'
+    LOG_FILE = BASE_DIR / 'data' / 'logs' / 'zero_trust_ids.log'
     
     # ML Models
     MODELS_DIR = BASE_DIR / 'data' / 'saved_models'
@@ -185,8 +185,8 @@ class ProductionConfig(Config):
     DEBUG = False
     
     # Use environment variables in production with fallbacks
-    SECRET_KEY = os.environ.get('SECRET_KEY') or 'ztxai-ids-production-secret-key-2024'
-    SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or f'sqlite:///{BASE_DIR / "data" / "ztxai_ids.db"}'
+    SECRET_KEY = os.environ.get('SECRET_KEY') or 'zero-trust-ids-production-secret-key-2024'
+    SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL') or f'sqlite:///{BASE_DIR / "data" / "zero_trust_ids.db"}'
     
     # Azure SQL connection string format
     # SQLALCHEMY_DATABASE_URI = 'mssql+pyodbc://user:pass@server.database.windows.net/dbname?driver=ODBC+Driver+17+for+SQL+Server'

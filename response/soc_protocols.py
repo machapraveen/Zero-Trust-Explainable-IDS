@@ -1,5 +1,5 @@
 """
-SOC Protocols for ZT-XAIIDS
+SOC Protocols for Zero-Trust IDS
 
 This module provides SOC (Aditya College of Engineering and Technology - CSE (AIML)) integration:
 - Incident ticketing
@@ -69,7 +69,7 @@ class IncidentTicket:
     affected_assets: List[str] = field(default_factory=list)
     
     # Detection info
-    detection_source: str = "ZT-XAIIDS"
+    detection_source: str = "Zero-Trust IDS"
     threat_type: str = ""
     severity_score: float = 0.0
     confidence_score: float = 0.0

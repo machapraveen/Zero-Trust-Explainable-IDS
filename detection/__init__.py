@@ -1,5 +1,5 @@
 """
-Detection Package for ZT-XAIIDS
+Detection Package for Zero-Trust IDS
 """
 
 from .detector import DetectionEngine, DetectionResult, ThreatSeverity, create_detection_engine

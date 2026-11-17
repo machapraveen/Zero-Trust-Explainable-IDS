@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Machine Learning Package
+Zero-Trust IDS Machine Learning Package
 Complete ML pipeline for network intrusion detection
 """
 

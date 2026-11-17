@@ -1,5 +1,5 @@
 """
-Zeek Log Parser for ZT-XAIIDS
+Zeek Log Parser for Zero-Trust IDS
 Parses Zeek (Bro) network logs
 """
 

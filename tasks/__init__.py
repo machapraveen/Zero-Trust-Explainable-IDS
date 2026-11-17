@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Tasks Module
+Zero-Trust IDS Tasks Module
 Background task processing
 """
 

@@ -1,5 +1,5 @@
 """
-WSGI Entry Point for ZT-XAIIDS
+WSGI Entry Point for Zero-Trust IDS
 ==============================
 Production Gunicorn / Waitress WSGI entrypoint.
 """

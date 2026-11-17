@@ -1,5 +1,5 @@
 """
-Data Seeder for ZT-XAIIDS
+Data Seeder for Zero-Trust IDS
 ======================
 Generates realistic sample data for testing and demonstration.
 This populates the database with:
@@ -234,7 +234,7 @@ def create_demo_user(app):
         if not demo:
             demo = User(
                 username='demo',
-                email='demo@ztxai-ids.local',
+                email='demo@zero-trust-ids.local',
                 password_hash=generate_password_hash('demo123'),
                 role='admin',
                 is_active=True
@@ -249,7 +249,7 @@ def create_demo_user(app):
         if not admin:
             admin = User(
                 username='admin',
-                email='admin@ztxai-ids.local',
+                email='admin@zero-trust-ids.local',
                 password_hash=generate_password_hash('admin123'),
                 role='admin',
                 is_active=True
@@ -310,7 +310,7 @@ def clear_existing_data(app):
 def seed_all(clear=False, flows=5000, alerts=500, days=7):
     """Seed all data."""
     print("\n" + "="*60)
-    print("🛡️  ZT-XAIIDS DATA SEEDER")
+    print("🛡️  Zero-Trust IDS DATA SEEDER")
     print("="*60 + "\n")
     
     app = create_app()
@@ -343,7 +343,7 @@ def seed_all(clear=False, flows=5000, alerts=500, days=7):
 if __name__ == '__main__':
     import argparse
     
-    parser = argparse.ArgumentParser(description='Seed ZT-XAIIDS database with sample data')
+    parser = argparse.ArgumentParser(description='Seed Zero-Trust IDS database with sample data')
     parser.add_argument('--clear', action='store_true', help='Clear existing data before seeding')
     parser.add_argument('--flows', type=int, default=5000, help='Number of network flows to generate')
     parser.add_argument('--alerts', type=int, default=500, help='Number of alerts to generate')

@@ -1,5 +1,5 @@
 """
-Alert Manager for ZT-XAIIDS
+Alert Manager for Zero-Trust IDS
 Handles alert creation, storage, and notification
 """
 
@@ -82,7 +82,7 @@ class Alert:
 
 class AlertManager:
     """
-    Manages security alerts for the ZT-XAIIDS system.
+    Manages security alerts for the Zero-Trust IDS system.
     Handles alert creation, deduplication, escalation, and notification.
     """
     

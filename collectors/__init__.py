@@ -1,5 +1,5 @@
 """
-Log Collectors Package for ZT-XAIIDS
+Log Collectors Package for Zero-Trust IDS
 
 This package provides comprehensive network traffic collection capabilities:
 - Suricata: Signature-based IDS alert parsing

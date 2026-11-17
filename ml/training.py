@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Training Utilities
+Zero-Trust IDS Training Utilities
 ==========================
 Helper functions for model training and evaluation
 """

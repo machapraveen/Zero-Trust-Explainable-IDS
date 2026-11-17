@@ -1,5 +1,5 @@
 """
-Baseline Engine for ZT-XAIIDS
+Baseline Engine for Zero-Trust IDS
 
 This module provides behavioral baseline tracking:
 - Per-host traffic baselines

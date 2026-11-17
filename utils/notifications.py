@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Notification System
+Zero-Trust IDS Notification System
 ===========================
 Multi-channel alert notifications (Email, Slack, Telegram, Webhooks)
 """
@@ -126,7 +126,7 @@ class EmailNotificationProvider(NotificationProvider):
         
         try:
             msg = MIMEMultipart('alternative')
-            msg['Subject'] = f"[ZT-XAIIDS] {message.priority.name}: {message.title}"
+            msg['Subject'] = f"[Zero-Trust IDS] {message.priority.name}: {message.title}"
             msg['From'] = self.from_email
             msg['To'] = ', '.join(self.recipients)
             
@@ -155,7 +155,7 @@ class EmailNotificationProvider(NotificationProvider):
     def _format_text_body(self, message: NotificationMessage) -> str:
         """Format plain text email body"""
         return f"""
-ZT-XAIIDS Security Alert
+Zero-Trust IDS Security Alert
 ======================
 
 {message.title}
@@ -173,7 +173,7 @@ Confidence: {f'{message.confidence:.1%}' if message.confidence else 'N/A'}
 Timestamp: {message.timestamp.strftime('%Y-%m-%d %H:%M:%S UTC')}
 
 ---
-This is an automated alert from ZT-XAIIDS.
+This is an automated alert from Zero-Trust IDS.
 """
     
     def _format_html_body(self, message: NotificationMessage) -> str:
@@ -207,7 +207,7 @@ This is an automated alert from ZT-XAIIDS.
 <body>
     <div class="container">
         <div class="header">
-            <h1>🛡️ ZT-XAIIDS Security Alert</h1>
+            <h1>🛡️ Zero-Trust IDS Security Alert</h1>
             <span class="alert-badge">{message.priority.name}</span>
         </div>
         <div class="content">
@@ -246,7 +246,7 @@ This is an automated alert from ZT-XAIIDS.
             </div>
         </div>
         <div class="footer">
-            This is an automated alert from ZT-XAIIDS | Network Intrusion Detection System
+            This is an automated alert from Zero-Trust IDS | Network Intrusion Detection System
         </div>
     </div>
 </body>
@@ -293,7 +293,7 @@ class SlackNotificationProvider(NotificationProvider):
                         {"title": "Confidence", "value": f"{message.confidence:.1%}" if message.confidence else "N/A", "short": True},
                         {"title": "Alert ID", "value": message.alert_id or "N/A", "short": True}
                     ],
-                    "footer": "ZT-XAIIDS",
+                    "footer": "Zero-Trust IDS",
                     "ts": int(message.timestamp.timestamp())
                 }]
             }
@@ -341,7 +341,7 @@ class TelegramNotificationProvider(NotificationProvider):
             emoji = severity_emoji.get(message.severity, '⚪')
             
             text = f"""
-{emoji} *ZT-XAIIDS Alert: {message.title}*
+{emoji} *Zero-Trust IDS Alert: {message.title}*
 
 {message.body}
 
@@ -411,7 +411,7 @@ class DiscordNotificationProvider(NotificationProvider):
                         {"name": "Confidence", "value": f"{message.confidence:.1%}" if message.confidence else "N/A", "inline": True},
                         {"name": "Alert ID", "value": message.alert_id or "N/A", "inline": True}
                     ],
-                    "footer": {"text": "ZT-XAIIDS"},
+                    "footer": {"text": "Zero-Trust IDS"},
                     "timestamp": message.timestamp.isoformat()
                 }]
             }
@@ -503,10 +503,10 @@ class PagerDutyNotificationProvider(NotificationProvider):
             payload = {
                 "routing_key": self.routing_key,
                 "event_action": "trigger",
-                "dedup_key": message.alert_id or f"ztxai-ids-{message.timestamp.timestamp()}",
+                "dedup_key": message.alert_id or f"zero-trust-ids-{message.timestamp.timestamp()}",
                 "payload": {
                     "summary": message.title,
-                    "source": "ZT-XAIIDS",
+                    "source": "Zero-Trust IDS",
                     "severity": severity_map.get(message.severity, 'info'),
                     "timestamp": message.timestamp.isoformat(),
                     "custom_details": {
@@ -536,7 +536,7 @@ class PagerDutyNotificationProvider(NotificationProvider):
 
 class NotificationManager:
     """
-    Central notification manager for ZT-XAIIDS.
+    Central notification manager for Zero-Trust IDS.
     Handles multiple notification channels with async delivery.
     """
     

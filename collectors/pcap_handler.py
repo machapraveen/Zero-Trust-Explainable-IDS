@@ -1,5 +1,5 @@
 """
-PCAP File Handler for ZT-XAIIDS
+PCAP File Handler for Zero-Trust IDS
 Processes PCAP files for offline analysis and feature extraction.
 Supports both PyShark and Scapy backends.
 """

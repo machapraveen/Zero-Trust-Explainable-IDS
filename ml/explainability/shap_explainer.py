@@ -1,5 +1,5 @@
 """
-SHAP Explainability Module for ZT-XAIIDS
+SHAP Explainability Module for Zero-Trust IDS
 Provides interpretable explanations for model predictions
 """
 

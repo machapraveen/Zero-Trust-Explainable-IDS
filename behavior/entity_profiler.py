@@ -1,5 +1,5 @@
 """
-Entity Profiler for ZT-XAIIDS
+Entity Profiler for Zero-Trust IDS
 
 This module provides comprehensive entity profiling:
 - Device classification (server, workstation, IoT, etc.)

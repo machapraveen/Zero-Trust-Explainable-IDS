@@ -1,5 +1,5 @@
 """
-Threat Intelligence Manager for ZT-XAIIDS
+Threat Intelligence Manager for Zero-Trust IDS
 
 This module provides:
 - Centralized threat intelligence management

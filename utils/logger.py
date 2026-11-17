@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Logger Configuration
+Zero-Trust IDS Logger Configuration
 ============================
 Centralized logging configuration for the application
 """
@@ -62,7 +62,7 @@ class JSONFormatter(logging.Formatter):
 
 
 def setup_logger(
-    name: str = 'ai_nids',
+    name: str = 'zero_trust_ids',
     level: str = 'INFO',
     log_dir: Optional[str] = None,
     console: bool = True,
@@ -156,7 +156,7 @@ def setup_logger(
     return logger
 
 
-def get_logger(name: str = 'ai_nids') -> logging.Logger:
+def get_logger(name: str = 'zero_trust_ids') -> logging.Logger:
     """
     Get or create a logger with the specified name.
     
@@ -204,7 +204,7 @@ def get_request_logger(request_id: str, user_id: Optional[str] = None) -> Logger
     Returns:
         Logger adapter with context
     """
-    logger = get_logger('ai_nids.request')
+    logger = get_logger('zero_trust_ids.request')
     extra = {'request_id': request_id}
     if user_id:
         extra['user_id'] = user_id

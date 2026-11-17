@@ -1,5 +1,5 @@
 """
-Behavioral Analysis Package for ZT-XAIIDS
+Behavioral Analysis Package for Zero-Trust IDS
 
 This package provides network behavior modeling:
 - Per-host baseline tracking

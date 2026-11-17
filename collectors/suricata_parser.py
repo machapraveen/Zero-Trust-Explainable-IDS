@@ -1,5 +1,5 @@
 """
-Suricata Log Parser for ZT-XAIIDS
+Suricata Log Parser for Zero-Trust IDS
 Parses Suricata EVE JSON logs and alert logs
 """
 

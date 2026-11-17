@@ -102,7 +102,7 @@ def export_pdf_report():
         
         pdf_buffer = generate_security_report(alerts, flows, days)
         
-        filename = f'ZT-XAIIDS_Security_Report_{datetime.utcnow().strftime("%Y%m%d_%H%M%S")}.pdf'
+        filename = f'Zero-Trust IDS_Security_Report_{datetime.utcnow().strftime("%Y%m%d_%H%M%S")}.pdf'
         
         return send_file(
             pdf_buffer,
@@ -192,7 +192,7 @@ def export_data(data_type):
         
     elif data_type == 'report':
         # Generate summary report
-        writer.writerow(['ZT-XAIIDS Security Report'])
+        writer.writerow(['Zero-Trust IDS Security Report'])
         writer.writerow([f'Generated: {datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S")}'])
         writer.writerow([f'Period: Last {days} days'])
         writer.writerow([])

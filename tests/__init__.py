@@ -1,7 +1,7 @@
 """
-ZT-XAIIDS Test Suite
+Zero-Trust IDS Test Suite
 ==================
-Unit tests for the ZT-XAIIDS application
+Unit tests for the Zero-Trust IDS application
 """
 
 import pytest

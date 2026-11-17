@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Helper Functions
+Zero-Trust IDS Helper Functions
 ========================
 Common utility functions for the application
 """

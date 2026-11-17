@@ -1,5 +1,5 @@
 """
-Quarantine Manager for ZT-XAIIDS
+Quarantine Manager for Zero-Trust IDS
 
 This module manages device quarantine operations:
 - Isolate compromised devices

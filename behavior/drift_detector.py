@@ -1,5 +1,5 @@
 """
-Drift Detector for ZT-XAIIDS
+Drift Detector for Zero-Trust IDS
 
 This module detects when network behavior drifts from established baselines.
 Critical for:

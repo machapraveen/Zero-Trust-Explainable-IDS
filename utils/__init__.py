@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Utilities Module
+Zero-Trust IDS Utilities Module
 ========================
 Common utility functions used across the application
 """

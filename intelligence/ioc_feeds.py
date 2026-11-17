@@ -1,5 +1,5 @@
 """
-IOC (Indicators of Compromise) Feeds for ZT-XAIIDS
+IOC (Indicators of Compromise) Feeds for Zero-Trust IDS
 
 This module provides interfaces to multiple threat intelligence feeds:
 - AlienVault OTX (Open Threat Exchange)

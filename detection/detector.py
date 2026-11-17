@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Detection Engine
+Zero-Trust IDS Detection Engine
 Core detection logic integrating ML models with real-time analysis
 """
 
@@ -64,7 +64,7 @@ class DetectionResult:
 
 class DetectionEngine:
     """
-    Main detection engine for ZT-XAIIDS.
+    Main detection engine for Zero-Trust IDS.
     Orchestrates ML models and provides real-time detection.
     """
     

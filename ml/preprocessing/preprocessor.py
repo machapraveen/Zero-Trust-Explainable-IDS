@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS ML Preprocessing Pipeline
+Zero-Trust IDS ML Preprocessing Pipeline
 Data preprocessing and feature engineering for network intrusion detection
 """
 

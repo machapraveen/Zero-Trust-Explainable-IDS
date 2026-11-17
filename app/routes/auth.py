@@ -276,7 +276,7 @@ def export_my_data():
         json.dumps(user_data, indent=2),
         mimetype='application/json',
         headers={
-            'Content-Disposition': f'attachment; filename=ztxai-ids-export-{current_user.username}-{datetime.utcnow().strftime("%Y%m%d")}.json'
+            'Content-Disposition': f'attachment; filename=zero-trust-ids-export-{current_user.username}-{datetime.utcnow().strftime("%Y%m%d")}.json'
         }
     )
     

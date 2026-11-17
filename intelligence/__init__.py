@@ -1,5 +1,5 @@
 """
-Threat Intelligence Package for ZT-XAIIDS
+Threat Intelligence Package for Zero-Trust IDS
 
 This package provides comprehensive threat intelligence capabilities:
 - IOC (Indicators of Compromise) feeds from multiple sources

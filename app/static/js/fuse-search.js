@@ -1,5 +1,5 @@
 /**
- * ZT-XAIIDS Fuzzy Search with Fuse.js
+ * Zero-Trust IDS Fuzzy Search with Fuse.js
  * ==================================
  * Provides instant fuzzy search across alerts, IPs, and attack types
  */

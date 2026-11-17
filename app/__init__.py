@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Flask Application Factory
+Zero-Trust IDS Flask Application Factory
 ==================================
 Main application package initialization.
 """
@@ -68,7 +68,7 @@ def create_app(config_name=None):
             if not User.query.filter_by(username='admin').first():
                 admin = User(
                     username='admin',
-                    email='admin@ztxai.local',
+                    email='admin@zerotrust.local',
                     role='admin'
                 )
                 admin.set_password('admin123')
@@ -76,7 +76,7 @@ def create_app(config_name=None):
             if not User.query.filter_by(username='demo').first():
                 demo = User(
                     username='demo',
-                    email='demo@ztxai.local',
+                    email='demo@zerotrust.local',
                     role='admin'
                 )
                 demo.set_password('demo123')
@@ -100,7 +100,7 @@ def create_app(config_name=None):
     # Register custom Jinja filters
     register_template_filters(app)
     
-    app.logger.info(f'ZT-XAIIDS initialized in {config_name} mode')
+    app.logger.info(f'Zero-Trust IDS initialized in {config_name} mode')
     
     return app
 

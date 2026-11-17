@@ -1,5 +1,5 @@
 """
-Response Engine for ZT-XAIIDS
+Response Engine for Zero-Trust IDS
 
 This module provides automated threat response:
 - Severity-based response selection

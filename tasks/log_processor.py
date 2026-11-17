@@ -1,5 +1,5 @@
 """
-ZT-XAIIDS Log Processor
+Zero-Trust IDS Log Processor
 ======================
 Background task for processing Suricata and Zeek logs
 """
@@ -493,7 +493,7 @@ class LogProcessor:
 def main():
     """Main entry point for log processor"""
     logger.info("=" * 60)
-    logger.info("ZT-XAIIDS Log Processor Starting")
+    logger.info("Zero-Trust IDS Log Processor Starting")
     logger.info("=" * 60)
     
     processor = LogProcessor(

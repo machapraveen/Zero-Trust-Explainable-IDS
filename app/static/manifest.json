@@ -1,6 +1,6 @@
 {
-  "name": "ZT-XAIIDS - Network Intrusion Detection System",
-  "short_name": "ZT-XAIIDS",
+  "name": "Zero-Trust IDS - Network Intrusion Detection System",
+  "short_name": "Zero-Trust IDS",
   "description": "Explainable Deep Learning Framework for Zero-Trust Intrusion Detection with real-time threat monitoring, ML-based anomaly detection, and comprehensive security analytics.",
   "start_url": "/dashboard",
   "scope": "/",
@@ -68,7 +68,7 @@
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "ZT-XAIIDS Dashboard"
+      "label": "Zero-Trust IDS Dashboard"
     },
     {
       "src": "/static/images/screenshots/alerts.png",

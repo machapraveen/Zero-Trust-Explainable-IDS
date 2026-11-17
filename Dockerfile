@@ -1,4 +1,4 @@
-# ZT-XAIIDS: Explainable Deep Learning Framework for Zero-Trust Intrusion Detection
+# Zero-Trust IDS: Explainable Deep Learning Framework for Zero-Trust Intrusion Detection
 # Department of CSE - AIML | Aditya College of Engineering and Technology
 
 FROM python:3.10-slim
@@ -22,17 +22,17 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 \
     curl \
     && rm -rf /var/lib/apt/lists/* \
-    && useradd -m -r ztxai
+    && useradd -m -r zerotrust
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY --chown=ztxai:ztxai . .
+COPY --chown=zerotrust:zerotrust . .
 
 RUN mkdir -p /app/instance /app/logs /app/data/processed /app/models \
-    && chown -R ztxai:ztxai /app
+    && chown -R zerotrust:zerotrust /app
 
-USER ztxai
+USER zerotrust
 
 EXPOSE 8000
 

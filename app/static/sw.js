@@ -1,15 +1,15 @@
 // =====================================================
-// ZT-XAIIDS Service Worker - Enhanced PWA Support
+// Zero-Trust IDS Service Worker - Enhanced PWA Support
 // =====================================================
 
-const CACHE_NAME = 'ztxai-ids-v3.1.0';
+const CACHE_NAME = 'zero-trust-ids-v3.2.0';
 const OFFLINE_URL = '/offline';
 
 // Assets to cache immediately on install
 const STATIC_ASSETS = [
-  '/static/css/style.css?v=3.1',
-  '/static/js/dashboard.js?v=3.1',
-  '/static/js/fuse-search.js?v=3.1',
+  '/static/css/style.css?v=3.2',
+  '/static/js/dashboard.js?v=3.2',
+  '/static/js/fuse-search.js?v=3.2',
   '/static/manifest.json',
   '/static/favicon.ico',
   '/static/images/icons/icon-192x192.png',
@@ -32,7 +32,7 @@ const DYNAMIC_CACHE_PATTERNS = [
 
 // Install event - cache static assets
 self.addEventListener('install', (event) => {
-  console.log('[SW] Installing service worker v3.1.0');
+  console.log('[SW] Installing service worker v3.2.0');
   
   event.waitUntil(
     caches.open(CACHE_NAME)
@@ -202,12 +202,12 @@ self.addEventListener('push', (event) => {
       { action: 'view', title: 'View Alert', icon: '/static/images/icons/icon-72x72.png' },
       { action: 'dismiss', title: 'Dismiss' }
     ],
-    tag: data.tag || 'ztxai-ids-alert',
+    tag: data.tag || 'zero-trust-ids-alert',
     renotify: true
   };
   
   event.waitUntil(
-    self.registration.showNotification(data.title || 'ZT-XAIIDS Alert', options)
+    self.registration.showNotification(data.title || 'Zero-Trust IDS Alert', options)
   );
 });
 

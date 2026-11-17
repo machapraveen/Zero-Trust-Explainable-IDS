@@ -1,5 +1,5 @@
 """
-Intelligence Aggregator for ZT-XAIIDS
+Intelligence Aggregator for Zero-Trust IDS
 
 This module provides:
 - Multi-source intelligence correlation

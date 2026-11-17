@@ -1,5 +1,5 @@
 """
-Autonomous Response Package for ZT-XAIIDS
+Autonomous Response Package for Zero-Trust IDS
 
 This package provides automated threat response capabilities:
 - Firewall integration (Windows netsh, Linux iptables, Cloud NSGs)
